@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and local settings
+.vscode/
+.idea/
+.codex/
+
+# Environment variables
+.env
+
+# Personal notes and development materials
+/Notes and archives/
+/prompts/
+/Notebooks/Docs/
+/ml/
+
+# Experiments — keep the example experiment
+/Notebooks/Experiments/*
+!/Notebooks/Experiments/example/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Ignore raw data by default
+/Notebooks/Raw Data/*

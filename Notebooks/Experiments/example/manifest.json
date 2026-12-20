@@ -1,0 +1,166 @@
+{
+    "experiment_id": "20261218_4e51b4b3",
+    "created_at": "2026-12-18T22:35:17.105814",
+    "artifacts": {
+        "tpe_hki_journeys.csv": {
+            "sha256": "b8f3ccbdff813b10cea64421b6d9260d67ee7170eec2bfd0c01b2b4bbb8b2f87",
+            "created_at": "2026-12-19T22:57:10.091464"
+        },
+        "tpe_hki_features_train.csv": {
+            "sha256": "b5ef64ec6c0c6da5d2b7caf4a32a4a8a382a74efebd82ee3e3346261a645fbd3",
+            "created_at": "2026-12-19T01:18:09.345087"
+        },
+        "tpe_hki_features_val.csv": {
+            "sha256": "a592aa45fdee06777c4b2c6be4b30d0bba9aa2f8b0d678d5b290e53edc83995b",
+            "created_at": "2026-12-19T01:18:09.360986"
+        },
+        "tpe_hki_features_test.csv": {
+            "sha256": "0ebb8ef02d7109a01d0aa59971d2a434c82bc3a61eb13183e9ffe8e51eb82213",
+            "created_at": "2026-12-19T01:18:09.392090"
+        },
+        "models/20261220T223153516632Z/mlp.joblib": {
+            "sha256": "c46cdf9e6a368360d4a3adf4f718ddaa768c364a3315c555156d790b9c87c88f",
+            "created_at": "2026-12-20T22:31:53.516632+00:00"
+        },
+        "models/20261220T223153516632Z/model_config.json": {
+            "sha256": "38bdff548aec8476467c265cb695b566f6df95070f79683b458859617ad22185",
+            "created_at": "2026-12-20T22:31:53.516632+00:00"
+        },
+        "models/20261220T223153516632Z/screening_results.csv": {
+            "sha256": "30b8ce883e710c120247c30953772138c7c7304a145a74d0a44af443139d4914",
+            "created_at": "2026-12-20T22:31:53.516632+00:00"
+        },
+        "models/20261220T223153516632Z/seed_stability.csv": {
+            "sha256": "e37e811f89c91f55d6cdc404f43d2d362aa75471ae2ffd278fc5ea1c0a5343a8",
+            "created_at": "2026-12-20T22:31:53.516632+00:00"
+        },
+        "models/20261220T223153516632Z/threshold_sweep.csv": {
+            "sha256": "0dd070504a92aa598e1d528fc253c4c57757703ebd02b5fc3e9764597118b038",
+            "created_at": "2026-12-20T22:31:53.516632+00:00"
+        },
+        "models/20261220T223153516632Z/validation_results.csv": {
+            "sha256": "32044ec43a0ad6b1b0449b3733c53d0b2a7ddd6d35d470261623de269f5824fd",
+            "created_at": "2026-12-20T22:31:53.516632+00:00"
+        },
+        "models/20261220T223153516632Z/xgboost.ubj": {
+            "sha256": "64984ce1d2f0f250f06a5214e5958b75954aa89b333747bad6556a378b904636",
+            "created_at": "2026-12-20T22:31:53.516632+00:00"
+        }
+    },
+    "data_validation": {
+        "created_at": "2026-12-19T22:57:10.064376",
+        "input": {
+            "zip_files_processed": 35
+        },
+        "coverage": {
+            "earliest_departure_date": "2024-01-01",
+            "latest_departure_date": "2026-11-30",
+            "unique_days_before_cleaning": 1064,
+            "unique_days_after_cleaning": 1063
+        },
+        "validation": {
+            "duplicate_departure_keys": 0,
+            "duplicate_arrival_keys": 0,
+            "unmatched_departures": 0,
+            "unmatched_arrivals": 0
+        },
+        "cleaning": {
+            "journeys_before_filtering": 42483,
+            "cancelled_journeys_removed": 395
+        },
+        "output": {
+            "rows": 42085,
+            "columns": 27
+        }
+    },
+    "eda": {
+        "completed_at": "2026-12-21T00:20:40.794500",
+        "start_date": "2024-01-01",
+        "end_date_exclusive": "2026-09-01",
+        "threshold_comparison": [
+            {
+                "Threshold (min)": 5,
+                "Late": 7679,
+                "Not late": 30755,
+                "Late (%)": 20.0
+            },
+            {
+                "Threshold (min)": 15,
+                "Late": 2413,
+                "Not late": 36021,
+                "Late (%)": 6.3
+            }
+        ]
+    },
+    "feature_testing": {
+        "tested_features": [
+            "Month",
+            "Number of arrivals last 2h",
+            "Number of arrivals last 1h",
+            "Minutes since 2nd last arrival",
+            "Share of late 24h window",
+            "Deviation of 2nd last arrival",
+            "Holiday",
+            "Share of late 1h window",
+            "Minutes since last arrival",
+            "Day of the week",
+            "Duration",
+            "Share of late 2h window",
+            "Departure time",
+            "Deviation of last arrival",
+            "Number of arrivals last 24h",
+            "Day of month"
+        ],
+        "log_losses": [
+            0.41472254686042787,
+            0.4059719030889804,
+            0.40255747147540366,
+            0.402284470492257,
+            0.40075448140877606,
+            0.4005660727172762,
+            0.4027713261394193,
+            0.40331689795196923,
+            0.4044163299657252,
+            0.40306916705417717,
+            0.4067279381389314,
+            0.41072326180764523,
+            0.4095253549254753,
+            0.41118532264324664,
+            0.41156580587735114,
+            0.4174517862962063
+        ],
+        "selected_features": [
+            "Month",
+            "Number of arrivals last 2h",
+            "Number of arrivals last 1h",
+            "Minutes since 2nd last arrival",
+            "Share of late 24h window",
+            "Deviation of 2nd last arrival"
+        ],
+        "selected_columns": [
+            "month_sin",
+            "month_cos",
+            "route_arrivals_last_2h",
+            "route_arrivals_last_1h",
+            "minutes_since_second_last_arrival",
+            "route_late_share_last_24h",
+            "second_last_arrival_delay_min"
+        ]
+    },
+    "selected_model_dir": "models/20261220T223153516632Z",
+    "final_model": {
+        "created_at": "2026-12-20T22:34:04.828088+00:00",
+        "model_dir": "ml/models/20261218_4e51b4b3/20261220T223404828088Z",
+        "artifacts": {
+            "mlp.joblib": {
+                "sha256": "69c30a7c43b0084cbaa5ded2cc20a265c3e1143017d57e3a87815bf9558d4f38"
+            },
+            "model_card.json": {
+                "sha256": "5caf6369a81ecda60a2746b6d21c85af51a3b546b6a73c8ade2cfe131fd5a032"
+            },
+            "xgboost.ubj": {
+                "sha256": "1fe4b8768ccee7fa76cd5ec8cd148576ac272555bc90851c2ea218fe6d1f1b5b"
+            }
+        }
+    }
+}

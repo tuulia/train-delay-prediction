@@ -1,0 +1,15 @@
+{
+    "experiment_id": "20261218_4e51b4b3",
+    "experiment_dir": "Experiments\\20261218_4e51b4b3",
+    "created_at": "2026-12-18T22:35:17.105108",
+    "train_start": "2024-01-01 00:00:00+02:00",
+    "validation_start": "2026-09-01 00:00:00+03:00",
+    "test_start": "2026-10-01 00:00:00+03:00",
+    "test_end": "2026-12-01 00:00:00+02:00",
+    "raw_data_dir": "Raw Data",
+    "train_zip_pattern": "digitraffic-rata-trains-*.zip",
+    "clean_dataset": "tpe_hki_journeys.csv",
+    "prediction_cutoff_minutes": 15,
+    "late_threshold_minutes": 5,
+    "random_state": 42
+}

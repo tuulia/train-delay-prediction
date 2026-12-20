@@ -1,0 +1,11 @@
+catboost==1.2.10
+holidays==0.108
+ipykernel==7.4.0
+joblib==1.6.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+numpy==2.5.4
+pandas==3.1.0
+scikit-learn==1.9.1
+tqdm==4.70.1
+xgboost==3.4.1
