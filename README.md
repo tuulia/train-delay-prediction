@@ -21,41 +21,13 @@ The final ensemble model combines a multilayer perceptron (MLP) and XGBoost. It 
 
 I divided the journeys into risk categories based on the predicted probabilities. For each category, I compared the average predicted probability with the proportion of journeys that actually arrived late. For example, the model estimated an average delay risk of 44.0% for journeys in the higher risk category, while 47.1% of those journeys arrived late. The closer these two values are, the better calibrated the predictions are within that risk category.
 
-![Predicted probabilities and observed late rates](predictionsvsobserved.png)
+![Predicted probabilities and observed late rates](assets/predictionsvsobserved.png)
 
 The overall late rate increased from 19.8% in the combined training and validation set to 29.5% in the test set. Even with this increase, the predicted probabilities remained within 2.7–4.1 percentage points of the observed late rates across all three risk categories. However, the model consistently underestimated the risk of late arrivals. 
 
 ## Pipeline
 
 The project consists of six Jupyter notebooks that can be run individually or as an automated pipeline. Each experiment has its own configuration, datasets and model artifacts, allowing multiple experiments to be run without overwriting previous results.
-```mermaid
-flowchart TD
-    A["Digitraffic historical data"]
-
-    subgraph Pipeline["ML Pipeline"]
-        B["Data validation and cleaning"]
-        C["Feature engineering and selection"]
-        D["Model training and evaluation"]
-        B --> C --> D
-    end
-
-    E[("Experiment storage")]
-    F["Exported models and model cards"]
-
-    A --> B
-    D --> E
-    D --> F
-
-    classDef source stroke:#278A85,color:#172B2A
-    classDef process stroke:#78658F,color:#30243E
-    classDef storage stroke:#E76F9D,color:#54263A
-
-    class A source
-    class B,C,D process
-    class E,F storage
-
-    style Pipeline fill:#F7F3FB,stroke:#78658F,color:#78658F
-```
 
 Each experiment maintains a manifest containing the selected features and SHA-256 hashes of the generated datasets and model artifacts. The notebooks verify these hashes before using the artifacts in subsequent stages. The final trained models and their model card are exported separately for future use in a prediction service.
 
